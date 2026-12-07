@@ -1,0 +1,12 @@
+<svg class="wf" xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 144 31" role="img" aria-label="FFC Type A versus Type B"><title>FFC Type A versus Type B</title><style>
+.wf-board{fill:var(--wf-board,#fff);stroke:currentColor;stroke-width:.45}
+.wf-part{fill:var(--wf-part,#f1f1ef);stroke:currentColor;stroke-width:.35}
+.wf-hl{fill:var(--wf-hl,#dfe9e1);stroke:currentColor;stroke-width:.45}
+.wf-hole{fill:var(--wf-bg,#f1f1ef);stroke:currentColor;stroke-width:.35}
+.wf-pin{fill:currentColor}
+.wf-lead{stroke:currentColor;stroke-width:.25;fill:none}
+.wf-dim{stroke:currentColor;stroke-width:.2;fill:none}
+.wf-t{font:500 2.6px var(--font-mono,'IBM Plex Mono',monospace);fill:currentColor}
+.wf-s{font:400 2.1px var(--font-mono,'IBM Plex Mono',monospace);fill:currentColor;opacity:.7}
+.wf-h{font:700 3.2px var(--font-head,'Space Grotesk',sans-serif);fill:currentColor}
+</style><text class="wf-h" x="0.00" y="4.00" text-anchor="start">Type A — use this</text><text class="wf-h" x="78.00" y="4.00" text-anchor="start">Type B — wrong</text><rect class="wf-board" x="0" y="10" width="64" height="12" rx=".5"/><rect class="wf-hl" x="0" y="10" width="8" height="12"/><rect class="wf-hl" x="56" y="10" width="8" height="12"/><text class="wf-s" x="32.00" y="17.20" text-anchor="middle">contacts on the same side</text><text class="wf-s" x="0.00" y="27.00" text-anchor="start">shaded = exposed contacts, same face</text><rect class="wf-board" x="78" y="10" width="64" height="12" rx=".5"/><rect class="wf-hl" x="78" y="10" width="8" height="12"/><rect class="wf-part" x="134" y="10" width="8" height="12"/><text class="wf-s" x="110.00" y="17.20" text-anchor="middle">contacts on opposite sides</text><text class="wf-s" x="78.00" y="27.00" text-anchor="start">one end flipped: pin order reversed</text></svg>

@@ -1,0 +1,12 @@
+<svg class="wf" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 37" role="img" aria-label="J4 EDID header"><title>J4 EDID header</title><style>
+.wf-board{fill:var(--wf-board,#fff);stroke:currentColor;stroke-width:.45}
+.wf-part{fill:var(--wf-part,#f1f1ef);stroke:currentColor;stroke-width:.35}
+.wf-hl{fill:var(--wf-hl,#dfe9e1);stroke:currentColor;stroke-width:.45}
+.wf-hole{fill:var(--wf-bg,#f1f1ef);stroke:currentColor;stroke-width:.35}
+.wf-pin{fill:currentColor}
+.wf-lead{stroke:currentColor;stroke-width:.25;fill:none}
+.wf-dim{stroke:currentColor;stroke-width:.2;fill:none}
+.wf-t{font:500 2.6px var(--font-mono,'IBM Plex Mono',monospace);fill:currentColor}
+.wf-s{font:400 2.1px var(--font-mono,'IBM Plex Mono',monospace);fill:currentColor;opacity:.7}
+.wf-h{font:700 3.2px var(--font-head,'Space Grotesk',sans-serif);fill:currentColor}
+</style><text class="wf-h" x="2.00" y="5.00" text-anchor="start">J4 EDID header</text><rect class="wf-part" x="2" y="9" width="45" height="12" rx="1"/><rect class="wf-board" x="4.30" y="12.8" width="4.4" height="4.4"/><text class="wf-t" x="6.50" y="26.00" text-anchor="middle">WE</text><text class="wf-s" x="6.50" y="29.40" text-anchor="middle">5</text><rect class="wf-board" x="13.30" y="12.8" width="4.4" height="4.4"/><text class="wf-t" x="15.50" y="26.00" text-anchor="middle">SCL</text><text class="wf-s" x="15.50" y="29.40" text-anchor="middle">4</text><rect class="wf-board" x="22.30" y="12.8" width="4.4" height="4.4"/><text class="wf-t" x="24.50" y="26.00" text-anchor="middle">SDA</text><text class="wf-s" x="24.50" y="29.40" text-anchor="middle">3</text><rect class="wf-board" x="31.30" y="12.8" width="4.4" height="4.4"/><text class="wf-t" x="33.50" y="26.00" text-anchor="middle">GND</text><text class="wf-s" x="33.50" y="29.40" text-anchor="middle">2</text><rect class="wf-hl" x="40.30" y="12.8" width="4.4" height="4.4"/><text class="wf-t" x="42.50" y="26.00" text-anchor="middle">VIO</text><text class="wf-s" x="42.50" y="29.40" text-anchor="middle">1</text><text class="wf-s" x="2.00" y="34.50" text-anchor="start">Top view, VGA connectors on the right. Shaded = pin 1.</text></svg>

@@ -1,0 +1,13 @@
+title: LazyOrca Docs
+description: Setup guides for LazyOrca boards. Built for legacy.
+url: https://docs.lazyorca.com
+shop: https://lazyorca.com
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter_opts:
+    disable: true
+exclude:
+  - README.md
+  - tools/
+permalink: pretty

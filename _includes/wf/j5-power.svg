@@ -1,0 +1,12 @@
+<svg class="wf" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 37" role="img" aria-label="J5 power"><title>J5 power</title><style>
+.wf-board{fill:var(--wf-board,#fff);stroke:currentColor;stroke-width:.45}
+.wf-part{fill:var(--wf-part,#f1f1ef);stroke:currentColor;stroke-width:.35}
+.wf-hl{fill:var(--wf-hl,#dfe9e1);stroke:currentColor;stroke-width:.45}
+.wf-hole{fill:var(--wf-bg,#f1f1ef);stroke:currentColor;stroke-width:.35}
+.wf-pin{fill:currentColor}
+.wf-lead{stroke:currentColor;stroke-width:.25;fill:none}
+.wf-dim{stroke:currentColor;stroke-width:.2;fill:none}
+.wf-t{font:500 2.6px var(--font-mono,'IBM Plex Mono',monospace);fill:currentColor}
+.wf-s{font:400 2.1px var(--font-mono,'IBM Plex Mono',monospace);fill:currentColor;opacity:.7}
+.wf-h{font:700 3.2px var(--font-head,'Space Grotesk',sans-serif);fill:currentColor}
+</style><text class="wf-h" x="2.00" y="5.00" text-anchor="start">J5 power</text><rect class="wf-part" x="10" y="9" width="12" height="18" rx="1"/><rect class="wf-hl" x="13.8" y="11.30" width="4.4" height="4.4"/><text class="wf-t" x="26.00" y="13.70" text-anchor="start">5V</text><text class="wf-s" x="36.00" y="13.70" text-anchor="start">pin 1</text><rect class="wf-board" x="13.8" y="20.30" width="4.4" height="4.4"/><text class="wf-t" x="26.00" y="22.70" text-anchor="start">GND</text><text class="wf-s" x="36.00" y="22.70" text-anchor="start">pin 2</text><text class="wf-s" x="2.00" y="34.00" text-anchor="start">Top view, board edge on the left. Marked 5V / GND.</text></svg>

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{%- if page.title -%}
+<title>{{ page.title }} | LazyOrca Docs</title>
+{%- else -%}
+<title>LazyOrca Docs</title>
+{%- endif %}
+<meta name="description" content="{{ page.description | default: site.description }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta property="og:title" content="{{ page.title | default: 'LazyOrca Docs' }}">
+<meta property="og:description" content="{{ page.description | default: site.description }}">
+<meta property="og:image" content="{{ site.url }}/assets/brand/social-1200x628.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/lazyorca-avatar-32.png">
+<link rel="apple-touch-icon" href="/assets/brand/lazyorca-avatar-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;600;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip m" href="#main">Skip to content</a>
+<aside class="announce m">Documentation for LazyOrca boards. <a href="{{ site.shop }}">Shop at lazyorca.com &rarr;</a></aside>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="logo" href="/" aria-label="LazyOrca Docs home">
+      <img src="/assets/brand/orca-mark.svg" alt="" width="36" height="24">
+      <span>LazyOrca</span><span class="logo-sub m">Docs</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="/vga2csi/"{% if page.url contains '/vga2csi/' %} aria-current="page"{% endif %}>VGA2CSI</a>
+      <a href="{{ site.shop }}">Shop</a>
+      <a href="{{ site.shop }}/pages/contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+{%- if page.section %}
+<div class="doc">
+  <nav class="side" aria-label="{{ page.section }}">
+    <p class="side-h m">{{ page.section }}</p>
+    {%- assign pages = site.pages | where: "section", page.section | sort: "order" -%}
+    <ol>
+    {%- for p in pages %}
+      <li><a href="{{ p.url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.nav | default: p.title }}</a></li>
+    {%- endfor %}
+    </ol>
+    <a class="side-buy" href="{{ site.shop }}/products/vga2csi-vga-to-csi-2-bridge">
+      <img src="/assets/img/vga2csi-1-main.jpg" alt="VGA2CSI board" loading="lazy" width="600" height="600">
+      <span class="m">VGA2CSI in the shop &rarr;</span>
+    </a>
+  </nav>
+  <article class="prose">
+    {%- if page.draft %}<p class="draft m">Draft. Some details are still being confirmed and may change.</p>{% endif %}
+    <h1>{{ page.title }}</h1>
+    {{ content }}
+    {%- assign idx = 0 -%}
+    {%- for p in pages -%}{%- if p.url == page.url -%}{%- assign idx = forloop.index0 -%}{%- endif -%}{%- endfor -%}
+    {%- assign prev_i = idx | minus: 1 -%}{%- assign next_i = idx | plus: 1 -%}
+    <nav class="pager m" aria-label="Pages">
+      {%- if idx > 0 -%}<a href="{{ pages[prev_i].url }}">&larr; {{ pages[prev_i].nav | default: pages[prev_i].title }}</a>{%- else -%}<span></span>{%- endif -%}
+      {%- if pages[next_i] -%}<a href="{{ pages[next_i].url }}">{{ pages[next_i].nav | default: pages[next_i].title }} &rarr;</a>{%- endif -%}
+    </nav>
+  </article>
+</div>
+{%- else %}
+{{ content }}
+{%- endif %}
+</main>
+<footer class="ftr">
+  <div class="wrap ftr-in">
+    <div>
+      <a class="logo" href="{{ site.shop }}"><img src="/assets/brand/orca-mark.svg" alt="" width="30" height="20"><span>LazyOrca</span></a>
+      <p class="m">Built for legacy.</p>
+    </div>
+    <ul class="m">
+      <li><a href="{{ site.shop }}">Shop</a></li>
+      <li><a href="{{ site.shop }}/collections/all">All boards</a></li>
+      <li><a href="{{ site.shop }}/pages/contact">Contact</a></li>
+      <li><a href="mailto:hello@lazyorca.com">hello@lazyorca.com</a></li>
+    </ul>
+  </div>
+  <p class="wrap m ftr-c">&copy; {{ site.time | date: "%Y" }} LazyOrca</p>
+</footer>
+<script>
+document.querySelectorAll('.prose pre').forEach(function (pre) {
+  var b = document.createElement('button');
+  b.className = 'copy m'; b.type = 'button'; b.textContent = 'Copy';
+  b.addEventListener('click', function () {
+    navigator.clipboard.writeText(pre.innerText.replace(/\nCopy$/, '')).then(function () {
+      b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1500);
+    });
+  });
+  pre.appendChild(b);
+});
+</script>
+</body>
+</html>
