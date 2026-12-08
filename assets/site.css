@@ -29,8 +29,10 @@ img { max-width: 100%; height: auto; }
 .announce a { color: var(--muted); }
 
 .hdr-in { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 16px; }
-.logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; font-size: 16px; }
-.logo img { display: block; }
+.logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
+.logo img { display: block; height: 28px; width: auto; }
+.ftr .logo img { height: 22px; }
+@media (max-width: 749px) { .hdr .logo img { height: 24px; } }
 .logo-sub { font-size: 11px; font-weight: 400; border: 1px solid var(--ink); padding: 1px 6px; text-transform: uppercase; letter-spacing: .04em; }
 .nav { display: flex; gap: 22px; font-size: 14px; }
 .nav a { text-decoration: none; }
