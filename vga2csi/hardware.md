@@ -5,7 +5,8 @@ nav: Hardware setup
 section: VGA2CSI
 order: 2
 draft: true
-description: Mount VGA2CSI, connect the camera cable, power and VGA.
+seo_title: "Connect VGA2CSI: camera cable, 5 V power and VGA"
+description: "Mount VGA2CSI and connect the 22-pin CSI-2 camera cable to the host, 5 V power, the PC's VGA output and an optional monitor."
 ---
 
 <figure>

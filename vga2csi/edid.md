@@ -5,7 +5,8 @@ nav: EDID
 section: VGA2CSI
 order: 4
 draft: true
-description: Change the video modes the PC sees by writing the EDID stored on VGA2CSI.
+seo_title: "VGA2CSI EDID: set the resolutions the PC sees"
+description: "Read and write the EDID EEPROM on VGA2CSI to choose which VGA resolutions and refresh rates the PC offers, up to 1080p60."
 ---
 
 The PC reads an **EDID** over the VGA cable to learn which resolutions the "display" supports, and picks its output mode from it. On VGA2CSI that EDID is stored on the board, not taken from the monitor on VGA OUT. You only need this page if you want the PC to offer different modes.

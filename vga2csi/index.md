@@ -5,7 +5,8 @@ nav: Overview
 section: VGA2CSI
 order: 1
 draft: true
-description: What VGA2CSI does, what is in the box, and where each connector is.
+seo_title: "VGA2CSI: VGA to MIPI CSI-2 capture board for single-board computers"
+description: "VGA2CSI captures VGA up to 1920 × 1080 at 60 Hz as a 4-lane MIPI CSI-2 camera stream on Linux single-board computers, with a VGA loop-out for a local monitor."
 ---
 
 <p class="lead">VGA2CSI turns the VGA output of a PC into a MIPI CSI-2 camera stream for a single-board computer, and passes the same picture on to a local monitor.</p>

@@ -5,7 +5,8 @@ nav: Troubleshooting
 section: VGA2CSI
 order: 5
 draft: true
-description: Common problems with VGA2CSI and how to fix them.
+seo_title: "VGA2CSI troubleshooting: no signal, wrong colours, blank monitor"
+description: "Fixes for VGA2CSI when the host does not find the board, reports no signal, shows wrong colours, or the loop-out monitor stays blank."
 ---
 
 ## The host does not find the board

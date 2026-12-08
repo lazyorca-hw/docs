@@ -5,7 +5,8 @@ nav: Linux setup
 section: VGA2CSI
 order: 3
 draft: true
-description: Device tree, driver checks and a first capture with v4l2-ctl.
+seo_title: "VGA2CSI Linux setup: device tree, tc358743 driver and v4l2 capture"
+description: "Add VGA2CSI to the device tree, check that the tc358743 driver finds it, read the PC's video mode and capture frames with v4l2-ctl."
 ---
 
 VGA2CSI appears to the host as a `tc358743` HDMI-to-CSI-2 bridge. The driver is part of mainline Linux (`CONFIG_VIDEO_TC358743`), so the host needs a device tree entry for it and nothing else.

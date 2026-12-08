@@ -11,3 +11,5 @@ exclude:
   - README.md
   - tools/
 permalink: pretty
+plugins:
+  - jekyll-sitemap
