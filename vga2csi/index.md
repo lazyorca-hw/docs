@@ -5,8 +5,8 @@ nav: Overview
 section: VGA2CSI
 order: 1
 draft: true
-seo_title: "VGA2CSI: VGA to CSI-2 converter and bridge for single-board computers"
-description: "VGA2CSI is a VGA to CSI converter: it captures VGA up to 1920 × 1080 at 60 Hz as a 4-lane MIPI CSI-2 camera stream on single-board computers, with VGA loop-out."
+seo_title: "VGA2CSI: VGA to CSI-2 converter for Raspberry Pi 5 and other SBCs"
+description: "VGA2CSI is a VGA to CSI converter for Raspberry Pi 5 and other single-board computers: VGA in up to 1920 × 1080 at 60 Hz, 4-lane MIPI CSI-2 out, VGA loop-out."
 ---
 
 <p class="lead">VGA2CSI is a VGA to CSI converter: a VGA to MIPI CSI-2 bridge that turns the VGA output of a PC into a camera stream for a single-board computer, and passes the same picture on to a local monitor.</p>
@@ -22,7 +22,7 @@ description: "VGA2CSI is a VGA to CSI converter: it captures VGA up to 1920 × 1
 - A **5 V DC supply** for the board. The camera connector does not power it.
 - A **VGA cable** from the PC, and optionally a second one to a monitor.
 
-Tested host: **KickPi K1 Mini** (RK3568). Other hosts with a 22-pin 4-lane connector and the same driver are expected to work but have not been tested yet; check the [troubleshooting](/vga2csi/troubleshooting/) page if yours does not.
+Tested hosts: **Raspberry Pi 5** and **KickPi K1 Mini** (RK3568). Other hosts with a 22-pin 4-lane connector and the same driver are expected to work but have not been tested yet; check the [troubleshooting](/vga2csi/troubleshooting/) page if yours does not.
 
 ## In the box
 
@@ -62,7 +62,7 @@ Tested host: **KickPi K1 Mini** (RK3568). Other hosts with a 22-pin 4-lane conne
 | Loop-out | VGA, same signal as the input |
 | Video output | MIPI CSI-2, 4 data lanes |
 | Colour encoding | YCbCr 4:2:2, BT.601, limited range |
-| EDID | Stored on the board, writable through J4, write-protected by default |
+| EDID | EEPROM on the board, empty when shipped, writable through J4, write-protected by default |
 | Power | 5 V DC on J5 |
 | Radios | None |
 

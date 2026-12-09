@@ -55,7 +55,7 @@ refclk_27m: vga2csi-refclk {
 
 The names `i2c_camera` and `csi_in` depend on the host. Start from the host's own camera overlay and replace its sensor node with this one.
 
-> **KickPi K1 Mini:** a ready-made overlay for the tested host will be published on this page.
+> **Raspberry Pi 5 and KickPi K1 Mini:** ready-made settings for the tested hosts will be published on this page.
 
 ## 2. Check that the board is found
 

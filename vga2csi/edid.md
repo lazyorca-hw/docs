@@ -9,18 +9,13 @@ seo_title: "VGA2CSI EDID: set the resolutions the PC sees"
 description: "Read and write the EDID EEPROM on VGA2CSI to choose which VGA resolutions and refresh rates the PC offers, up to 1080p60."
 ---
 
-The PC reads an **EDID** over the VGA cable to learn which resolutions the "display" supports, and picks its output mode from it. On VGA2CSI that EDID is stored on the board, not taken from the monitor on VGA OUT. You only need this page if you want the PC to offer different modes.
+The PC reads an **EDID** over the VGA cable to learn which resolutions the "display" supports, and picks its output mode from it. On VGA2CSI that EDID is stored on the board, not taken from the monitor on VGA OUT. You only need this page if you want the PC to offer specific modes.
 
-## The default EDID
+## As shipped: empty
 
-The board is meant to ship with an EDID that advertises:
+The EDID EEPROM is empty when the board ships. Most PCs still detect a wired display without an EDID and output a standard VGA mode, so the board works out of the box.
 
-| Mode | |
-|---|---|
-| 1920 × 1080 at 60 Hz | Preferred |
-| 1280 × 1024, 1280 × 720, 1024 × 768, 800 × 600, 640 × 480 at 60 Hz | Also offered |
-
-A download of this default image will be added here, so you can restore it after experimenting.
+Program the EEPROM when you need something else: a particular resolution or refresh rate, a preferred mode, or a PC that will not output a picture until it reads an EDID.
 
 ## Header J4
 
