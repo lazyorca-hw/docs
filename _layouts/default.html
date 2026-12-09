@@ -30,7 +30,7 @@
 {%- if page.section %}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"TechArticle","headline":{{ doc_title | jsonify }},"description":{{ page.description | jsonify }},"url":"{{ site.url }}{{ page.url }}","inLanguage":"en","about":{"@type":"Product","name":"VGA2CSI","url":"{{ site.shop }}/products/vga2csi-vga-to-csi-2-bridge","brand":{"@type":"Brand","name":"LazyOrca"}},"publisher":{"@type":"Organization","name":"LazyOrca","url":"{{ site.shop }}","logo":"{{ site.url }}/assets/brand/lazyorca-avatar-512.png"}},
+{"@type":"TechArticle","headline":{{ doc_title | jsonify }},"description":{{ page.description | jsonify }},"url":"{{ site.url }}{{ page.url }}","inLanguage":"en","about":{"@type":"Thing","name":"VGA2CSI","url":"{{ site.shop }}/products/vga2csi-vga-to-csi-2-bridge"},"publisher":{"@type":"Organization","name":"LazyOrca","url":"{{ site.shop }}","logo":"{{ site.url }}/assets/brand/lazyorca-avatar-512.png"}},
 {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LazyOrca Docs","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"{{ page.section }}","item":"{{ site.url }}/vga2csi/"}{% if page.url != '/vga2csi/' %},{"@type":"ListItem","position":3,"name":{{ page.title | jsonify }},"item":"{{ site.url }}{{ page.url }}"}{% endif %}]}
 ]}
 </script>
